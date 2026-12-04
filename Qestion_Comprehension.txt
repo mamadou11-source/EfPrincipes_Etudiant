@@ -1,0 +1,17 @@
+1.
+Rien n'est enregistré dans la base de données l'objet est seulement suivi en mémoire par le dbContext les opérations INSERT, UPDATE et DELETE ne sont envoyées à la base qu'au moment de l'appel à saveChanges().
+
+2. 
+Le DbContext est le pont complet vers la base de données il gère la connexion le suivi des changements et la méthode SaveChanges() un DbSet représente une table à l'intérieur de ce pont (par exemple db.Livres).
+
+3. 
+La méthode Up applique les changements tandis que la méthode Down les annule elle permet de revenir à la version précédente de la base de données.
+
+4.
+Elle liste les migrations déjà appliquées à la base de données Entity Framework la consulte pour savoir quelles migrations restent à exécuter
+
+5.
+Parce que la prochaine génération avec l'option -Force écrase ces fichiers et les modifications seraient perdues il faut utiliser une classe partial dans un autre fichier.
+
+6.
+Il n'y a aucune différence de résultat ni de SQL généré la syntaxe Query ressemble au SQL (from, where, select) tandis que la syntaxe Method utilise des méthodes enchaînées et des expressions lambda (Where(l => ...)). 

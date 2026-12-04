@@ -1,0 +1,13 @@
+1. Les annotations :
+En Database First la classe utilise des annotations comme [Key] [StringLength] et
+[InverseProperty] pour préciser les caractéristiques des propriétés 
+En Code First ces annotations ne sont pas présentes dans notre classe.
+
+2. La déclaration de la classe : 
+En Database First la classe est déclarée avec le mot-clé partial ce qui permet de l'étendre dans un autre fichier 
+En Code First la classe est déclarée simplement avec public class Auteur.
+
+3. La collection des livres :	  
+En Code First la collection est déclarée avec List<Livre> 
+En Database First elle utilise ICollection<Livre> avec le mot-clé virtual 
+et une initialisation avec new List<Livre>()
